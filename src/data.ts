@@ -4,7 +4,7 @@
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
-  name: "Shrivas Shripad Nadiger",
+  name: "Shrivas Nadiger",
   title: "AI Software Developer",
   tagline:
     "I build fast, clean, reliable AI Integrated Websites and Softwares with AI assisted Coding - Definatly not Vibe coder .",
@@ -122,13 +122,24 @@ export const projects: Project[] = [
 
 export const skills: { group: string; items: string[] }[] = [
   { group: "Languages", items: ["Python", "C#", "Java", "SQL", "JavaScript"] },
+
   {
-    group: ".NET stack",
-    items: [".NET 8", "ASP.NET Core", "EF Core", "LINQ", "Web API"],
+    group: "AI/ML",
+    items: ["LLMs", "RAG", "Langchain", "Vector DBs", "MCP", "Local LLMs"],
   },
   {
-    group: "Frontend",
-    items: ["Vue.js", "React.js", "Vite", "Tailwind CSS"],
+    group: "Full Stack",
+    items: [
+      "Vue.js",
+      "React.js",
+      "Vite",
+      "Tailwind CSS",
+      "ASP.Net Core",
+      "EF Core",
+      "FastAPI",
+      "Express.js",
+      "PostgreSQL",
+    ],
   },
   {
     group: "CS core",
@@ -136,6 +147,14 @@ export const skills: { group: string; items: string[] }[] = [
   },
   {
     group: "Tools",
-    items: ["Git", "GitHub", "Docker", "Ollama", "Postman", "IBM ACE"],
+    items: [
+      "Git",
+      "GitHub",
+      "Claude Code",
+      "Docker",
+      "Ollama",
+      "Postman",
+      "IBM ACE",
+    ],
   },
 ];
