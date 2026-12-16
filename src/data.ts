@@ -7,7 +7,7 @@ export const profile = {
   name: "Shrivas Nadiger",
   title: "AI Software Developer",
   tagline:
-    "I build fast, clean, reliable AI Integrated Websites and Softwares with AI assisted Coding - Definatly not Vibe coder .",
+    "I build fast, clean, reliable AI-integrated websites and software with AI-assisted coding. Definitely not a vibe coder.",
   email: "shrivasnadiger@gmail.com",
   resume: "/Shrivas_Shripad_Nadiger_Resume.pdf", // file lives in /public
   socials: [
@@ -24,7 +24,7 @@ export const about: string[] = [
   "I am Shrivas Shripad Nadiger, a Software Developer and AI enthusiast with a BE in Artificial Intelligence and Data Science from CMR Institute of Technology, Bengaluru. I'm passionate about building intelligent and innovative software solutions.",
   "My expertise spans Full-Stack Development, Generative AI, and Enterprise Application Integration. I enjoy working with LLMs, RAG pipelines, AI agents, MCP, and exploring real-time speech-to-speech AI architectures.",
   "Driven by curiosity and continuous learning, I enjoy exploring emerging technologies and solving real-world challenges. My goal is to transform innovative ideas into efficient, scalable, and impactful solutions.",
-  "Currently I am Looking for a Full Time Oppotunity as AI and Full Stack Developer",
+  "I am currently looking for a full-time opportunity as an AI and Full-Stack Developer.",
 ];
 
 export type Experience = {
@@ -42,12 +42,12 @@ export const experience: Experience[] = [
     role: "Gen AI Intern",
     company: "CampusPe",
     url: "#",
-    desc: "Worked on LLM API integration using Groq, including prompt tuning, retry/error handling, and Built RAG application using Langchain and ChromaDB setup for vector storage and similarity-based (cosine-similarity) retrieval",
-    tags: ["Python", "Langchain", "Chorma DB", "LLMs"],
+    desc: "Worked on LLM API integration using Groq, including prompt tuning, and retry/error handling. Built a RAG application using LangChain, with ChromaDB set up for vector storage and similarity-based (cosine similarity) retrieval.",
+    tags: ["Python", "LangChain", "ChromaDB", "LLMs"],
   },
   {
     date: "April 2026 — July 2026",
-    role: "Programmar Analyst Traniee",
+    role: "Programmer Analyst Trainee",
     company: "Cognizant",
     url: "#",
     desc: "Gained practical knowledge of application and system integration using REST and SOAP Web Services, along with proficiency in ESQL for message transformation, data processing, and integration flow development. Developed a foundational understanding of Message Queues (MQ) and asynchronous communication between enterprise applications.",
@@ -125,7 +125,7 @@ export const skills: { group: string; items: string[] }[] = [
 
   {
     group: "AI/ML",
-    items: ["LLMs", "RAG", "Langchain", "Vector DBs", "MCP", "Local LLMs"],
+    items: ["LLMs", "RAG", "LangChain", "Vector DBs", "MCP", "Local LLMs"],
   },
   {
     group: "Full Stack",
@@ -134,7 +134,7 @@ export const skills: { group: string; items: string[] }[] = [
       "React.js",
       "Vite",
       "Tailwind CSS",
-      "ASP.Net Core",
+      "ASP.NET Core",
       "EF Core",
       "FastAPI",
       "Express.js",
